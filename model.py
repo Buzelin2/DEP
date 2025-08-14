@@ -12,7 +12,7 @@ import torch.nn as nn
 
 # -------------------------- Placeholders --------------------------- #
 ENTER_HERE1 = "ENTER_HERE1"
-ENTHER_HERE2 = "ENTHER_HERE2"  # (spelling kept exactly as requested)
+ENTHER_HERE2 = "ENTHER_HERE2"
 
 # ---------------------------- Config ------------------------------- #
 @dataclass
